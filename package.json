@@ -1,0 +1,27 @@
+{
+  "name": "@blobsvault/mcp",
+  "version": "1.0.0",
+  "description": "MCP server for BlobsVault - 2FA for AI agents",
+  "main": "src/index.js",
+  "type": "module",
+  "bin": {
+    "blobsvault-mcp": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "node-fetch": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "2fa", "totp", "blobsvault", "ai-agents"],
+  "author": "BlobsVault",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kiragami27/blobsvault-mcp.git"
+  }
+}
